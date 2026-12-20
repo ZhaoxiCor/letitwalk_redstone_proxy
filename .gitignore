@@ -1,0 +1,21 @@
+# Gradle / build output
+.gradle/
+build/
+run/
+logs/
+*.log
+
+# Local test worlds and crash reports
+run-data/
+crash-reports/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Third-party dependency jars are not redistributed; see libs/README.md
+libs/*.jar
