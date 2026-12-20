@@ -1,8 +1,8 @@
-# letitawlk_redstone_proxy
+# letitwalk_redstone_proxy
 
 Minecraft 1.21.1 NeoForge 模组：为 Let it Walk! 提供简体中文翻译，并添加“步行机红石代理”（`walker_redstone_proxy`）方块。
 
-- Mod ID：`letitawlk_redstone_proxy`
+- Mod ID：`letitwalk_redstone_proxy`
 - 版本：`1.0.8`
 - 作者：ZhaoxiCor
 - 许可证：MIT
@@ -39,9 +39,9 @@ Minecraft 1.21.1 NeoForge 模组：为 Let it Walk! 提供简体中文翻译，�
 
 ## 安装
 
-1. 将构建好的 `letitawlk_redstone_proxy-<version>.jar` 放入 `.minecraft/mods`（或对应版本实例的 `mods` 目录）。
+1. 将构建好的 `letitwalk_redstone_proxy-<version>.jar` 放入 `.minecraft/mods`（或对应版本实例的 `mods` 目录）。
 2. 同时安装上表所列必需依赖。
-3. 注意：本模组的 Mod ID 已从旧版 `letitwalk_zhcn` 迁移为 `letitawlk_redstone_proxy`，旧存档中已放置的旧 ID 方块不会自动迁移，请移除旧版 jar 并重新放置。
+3. 注意：本模组的 Mod ID 已从旧版 `letitwalk_zhcn` 迁移为 `letitwalk_redstone_proxy`，旧存档中已放置的旧 ID 方块不会自动迁移，请移除旧版 jar 并重新放置。
 
 ## 合成
 
@@ -80,7 +80,7 @@ Windows 下：
 gradlew.bat build
 ```
 
-构建产物输出到 `build/libs/letitawlk_redstone_proxy-<version>.jar`。
+构建产物输出到 `build/libs/letitwalk_redstone_proxy-<version>.jar`。
 
 ## 项目结构
 

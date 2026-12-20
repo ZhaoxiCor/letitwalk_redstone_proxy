@@ -3,14 +3,14 @@
   "credit": "Made with Blockbench",
   "textures": {
     "0": "let_it_walk:block/klaxium_casing",
-    "2": "letitawlk_redstone_proxy:block/walker_redstone_proxy/2",
-    "3": "letitawlk_redstone_proxy:block/walker_redstone_proxy/3",
-    "4": "letitawlk_redstone_proxy:block/walker_redstone_proxy/4",
-    "5": "letitawlk_redstone_proxy:block/walker_redstone_proxy/5",
-    "7": "letitawlk_redstone_proxy:block/walker_redstone_proxy/6",
-    "8": "letitawlk_redstone_proxy:block/walker_redstone_proxy/7",
-    "9": "letitawlk_redstone_proxy:block/walker_redstone_proxy/8",
-    "10": "letitawlk_redstone_proxy:block/walker_redstone_proxy/9",
+    "2": "letitwalk_redstone_proxy:block/walker_redstone_proxy/2",
+    "3": "letitwalk_redstone_proxy:block/walker_redstone_proxy/3",
+    "4": "letitwalk_redstone_proxy:block/walker_redstone_proxy/4",
+    "5": "letitwalk_redstone_proxy:block/walker_redstone_proxy/5",
+    "7": "letitwalk_redstone_proxy:block/walker_redstone_proxy/6",
+    "8": "letitwalk_redstone_proxy:block/walker_redstone_proxy/7",
+    "9": "letitwalk_redstone_proxy:block/walker_redstone_proxy/8",
+    "10": "letitwalk_redstone_proxy:block/walker_redstone_proxy/9",
     "particle": "let_it_walk:block/klaxium_casing"
   },
   "elements": [

@@ -34,6 +34,6 @@ public enum ProxyFace {
     }
 
     public String translationKey() {
-        return "letitawlk_redstone_proxy.proxy.face." + id;
+        return "letitwalk_redstone_proxy.proxy.face." + id;
     }
 }

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "letitwalk_redstone_proxy:block/walker_redstone_proxy",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "letitwalk_redstone_proxy:block/walker_redstone_proxy",
+      "y": 0
+    },
+    "facing=west": {
+      "model": "letitwalk_redstone_proxy:block/walker_redstone_proxy",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "letitwalk_redstone_proxy:block/walker_redstone_proxy",
+      "y": 270
+    }
+  }
+}

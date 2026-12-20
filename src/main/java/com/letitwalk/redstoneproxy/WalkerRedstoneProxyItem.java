@@ -38,18 +38,18 @@ public class WalkerRedstoneProxyItem extends BlockItem implements WalkerLink.Lin
 
     @Override
     public Component linkedMessage() {
-        return Component.translatable("letitawlk_redstone_proxy.link.proxy");
+        return Component.translatable("letitwalk_redstone_proxy.link.proxy");
     }
 
     @Override
     public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
         super.appendHoverText(stack, context, tooltip, flag);
         WalkerLink.tooltip(linked(stack), tooltip);
-        tooltip.add(Component.translatable("tooltip.letitawlk_redstone_proxy.walker_redstone_proxy.summary").withStyle(ChatFormatting.GRAY));
-        tooltip.add(Component.translatable("tooltip.letitawlk_redstone_proxy.walker_redstone_proxy.bind").withStyle(ChatFormatting.GRAY));
-        tooltip.add(Component.translatable("tooltip.letitawlk_redstone_proxy.walker_redstone_proxy.bind_item").withStyle(ChatFormatting.GRAY));
-        tooltip.add(Component.translatable("tooltip.letitawlk_redstone_proxy.walker_redstone_proxy.configure").withStyle(ChatFormatting.GRAY));
-        tooltip.add(Component.translatable("tooltip.letitawlk_redstone_proxy.walker_redstone_proxy.defaults").withStyle(ChatFormatting.DARK_GRAY));
-        tooltip.add(Component.translatable("tooltip.letitawlk_redstone_proxy.walker_redstone_proxy.analog").withStyle(ChatFormatting.DARK_GRAY));
+        tooltip.add(Component.translatable("tooltip.letitwalk_redstone_proxy.walker_redstone_proxy.summary").withStyle(ChatFormatting.GRAY));
+        tooltip.add(Component.translatable("tooltip.letitwalk_redstone_proxy.walker_redstone_proxy.bind").withStyle(ChatFormatting.GRAY));
+        tooltip.add(Component.translatable("tooltip.letitwalk_redstone_proxy.walker_redstone_proxy.bind_item").withStyle(ChatFormatting.GRAY));
+        tooltip.add(Component.translatable("tooltip.letitwalk_redstone_proxy.walker_redstone_proxy.configure").withStyle(ChatFormatting.GRAY));
+        tooltip.add(Component.translatable("tooltip.letitwalk_redstone_proxy.walker_redstone_proxy.defaults").withStyle(ChatFormatting.DARK_GRAY));
+        tooltip.add(Component.translatable("tooltip.letitwalk_redstone_proxy.walker_redstone_proxy.analog").withStyle(ChatFormatting.DARK_GRAY));
     }
 }

@@ -27,6 +27,6 @@ public enum ProxyAction {
     }
 
     public String translationKey() {
-        return "letitawlk_redstone_proxy.proxy.action." + name().toLowerCase(Locale.ROOT);
+        return "letitwalk_redstone_proxy.proxy.action." + name().toLowerCase(Locale.ROOT);
     }
 }

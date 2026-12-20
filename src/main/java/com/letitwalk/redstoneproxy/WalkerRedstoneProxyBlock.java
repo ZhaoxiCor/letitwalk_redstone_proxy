@@ -108,7 +108,7 @@ public class WalkerRedstoneProxyBlock extends BaseEntityBlock {
         if (!level.isClientSide && level.getBlockEntity(pos) instanceof WalkerRedstoneProxyBlockEntity proxy) {
             proxy.bind(walkerId);
             player.displayClientMessage(Component.translatable(
-                    "letitawlk_redstone_proxy.message.walker_redstone_proxy.linked",
+                    "letitwalk_redstone_proxy.message.walker_redstone_proxy.linked",
                     walkerId.toString().substring(0, 8)), true);
         }
         return ItemInteractionResult.sidedSuccess(level.isClientSide);

@@ -52,7 +52,7 @@ public class WalkerRedstoneProxyScreen extends Screen {
     private ProxyFace openDropdown;
 
     public WalkerRedstoneProxyScreen(BlockPos pos, int[] initialActions) {
-        super(Component.translatable("screen.letitawlk_redstone_proxy.walker_redstone_proxy.title"));
+        super(Component.translatable("screen.letitwalk_redstone_proxy.walker_redstone_proxy.title"));
         this.pos = pos;
         this.actions = normalizeActions(initialActions);
     }
@@ -105,7 +105,7 @@ public class WalkerRedstoneProxyScreen extends Screen {
 
         int doneWidth = 90;
         this.doneButton = Button.builder(
-                        Component.translatable("screen.letitawlk_redstone_proxy.walker_redstone_proxy.done"),
+                        Component.translatable("screen.letitwalk_redstone_proxy.walker_redstone_proxy.done"),
                         button -> this.onClose())
                 .bounds(this.panelLeft + (PANEL_WIDTH - doneWidth) / 2, this.panelTop + PANEL_HEIGHT - 30, doneWidth, 20)
                 .build();
@@ -115,7 +115,7 @@ public class WalkerRedstoneProxyScreen extends Screen {
 
     private void updateButtonTooltips() {
         Tooltip tooltip = this.openDropdown == null
-                ? Tooltip.create(Component.translatable("screen.letitawlk_redstone_proxy.walker_redstone_proxy.action_hint"))
+                ? Tooltip.create(Component.translatable("screen.letitwalk_redstone_proxy.walker_redstone_proxy.action_hint"))
                 : null;
         for (Button button : this.faceButtons) {
             if (button != null) {
@@ -296,7 +296,7 @@ public class WalkerRedstoneProxyScreen extends Screen {
             guiGraphics.drawCenteredString(this.font, title, this.width / 2, this.panelTop + 10, 0xFFFFFFFF);
         }
 
-        Component hint = Component.translatable("screen.letitawlk_redstone_proxy.walker_redstone_proxy.hint");
+        Component hint = Component.translatable("screen.letitwalk_redstone_proxy.walker_redstone_proxy.hint");
         int hintWidth = this.font.width(hint);
         if (this.openDropdown == null || !intersects(
                 (this.width - hintWidth) / 2, this.panelTop + 23, hintWidth, 9,

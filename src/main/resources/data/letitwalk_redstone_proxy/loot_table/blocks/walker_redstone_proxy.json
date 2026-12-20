@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "letitawlk_redstone_proxy:walker_redstone_proxy"
+          "name": "letitwalk_redstone_proxy:walker_redstone_proxy"
         }
       ],
       "conditions": [
